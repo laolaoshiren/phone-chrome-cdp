@@ -7,7 +7,12 @@
 通过 ADB 连接手机 Chrome 的 DevTools Protocol，用原始 WebSocket 控制浏览器。导航、注入 JavaScript、读写 Cookie、拦截网络 — Playwright 能做的，我们都能做，还不用装它。
 
 [![GitHub Stars](https://img.shields.io/github/stars/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp)
+[![GitHub Forks](https://img.shields.io/github/forks/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp/fork)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+### 🔗 **源码仓库：[github.com/laolaoshiren/phone-chrome-cdp](https://github.com/laolaoshiren/phone-chrome-cdp)**
+
+> **⭐ 如果你在 ClawHub / Skills Hub / 其他地方看到这个项目 — 去 [GitHub 仓库](https://github.com/laolaoshiren/phone-chrome-cdp) 点个 Star 支持一下！**
 
 ---
 

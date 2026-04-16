@@ -7,7 +7,12 @@
 ADB を使ってスマホの Chrome を raw WebSocket CDP で制御。ナビゲート、JavaScript注入、Cookie読み書き、ネットワーク監視 — Playwrightでできることを、インストールなしで実現。
 
 [![GitHub Stars](https://img.shields.io/github/stars/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp)
+[![GitHub Forks](https://img.shields.io/github/forks/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp/fork)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+### 🔗 **ソースコード: [github.com/laolaoshiren/phone-chrome-cdp](https://github.com/laolaoshiren/phone-chrome-cdp)**
+
+> **⭐ ClawHub / Skills Hub で見つけたら、[GitHub リポジトリ](https://github.com/laolaoshiren/phone-chrome-cdp)に Star を！**
 
 ---
 

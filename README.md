@@ -7,10 +7,15 @@
 Control Chrome on your phone via ADB using raw WebSocket CDP. Navigate, inject JavaScript, read/write cookies, intercept network — everything Playwright can do, without installing it.
 
 [![GitHub Stars](https://img.shields.io/github/stars/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp)
+[![GitHub Forks](https://img.shields.io/github/forks/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp/fork)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%2B%20ADB-green.svg)]()
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-brightgreen.svg)]()
+
+### 🔗 **Source Code: [github.com/laolaoshiren/phone-chrome-cdp](https://github.com/laolaoshiren/phone-chrome-cdp)**
+
+> **⭐ If you found this on ClawHub / Skills Hub / elsewhere — Star the [GitHub repo](https://github.com/laolaoshiren/phone-chrome-cdp) for updates!**
 
 ---
 

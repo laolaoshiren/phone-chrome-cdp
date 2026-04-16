@@ -7,7 +7,12 @@
 ADB를 통해 스마트폰의 Chrome을 raw WebSocket CDP로 제어. 탐색, JavaScript 주입, Cookie 읽기/쓰기, 네트워크 모니터링 — Playwright가 할 수 있는 모든 것을 설치 없이 구현.
 
 [![GitHub Stars](https://img.shields.io/github/stars/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp)
+[![GitHub Forks](https://img.shields.io/github/forks/laolaoshiren/phone-chrome-cdp?style=social)](https://github.com/laolaoshiren/phone-chrome-cdp/fork)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+### 🔗 **소스 코드: [github.com/laolaoshiren/phone-chrome-cdp](https://github.com/laolaoshiren/phone-chrome-cdp)**
+
+> **⭐ ClawHub / Skills Hub에서 발견하셨다면 [GitHub 저장소](https://github.com/laolaoshiren/phone-chrome-cdp)에 Star를 눌러주세요!**
 
 ---
 
